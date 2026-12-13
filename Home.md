@@ -596,6 +596,15 @@ Propositions de Bouchefa Kheira Dalia :
 ![Propositions de Bouchefa Kheira Dalia](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/Document102_page-0001.jpg)
 
 
+Propositions de Ikhlef Imene :
+
+![Propositions d'Imene](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/propositions_imene.png)
+
+Maquette : 
+
+![Maquette de la page 1](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/maquette_page1.png)
+
+
 ![Capture formulaire 1](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_1.png)
 
 ![Capture formulaire 2](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_2.png)
