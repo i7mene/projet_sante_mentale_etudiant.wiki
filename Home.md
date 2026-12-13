@@ -594,3 +594,14 @@ La publication permet de rendre le tableau de bord accessible directement depuis
 Propositions de Bouchefa Kheira Dalia : 
 
 ![Propositions de Bouchefa Kheira Dalia](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/Document102_page-0001.jpg)
+
+
+![Capture formulaire 1](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_1.png)
+
+![Capture formulaire 2](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_2.png)
+
+![Capture formulaire 3](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_3.png)
+
+![Capture formulaire 4](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_4.png)
+
+![Capture formulaire 5](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/captures_forms_5.png)
