@@ -1,5 +1,5 @@
 <footer class="footer">
-    <img src="images/footer.png" alt="Pied de page du projet">
+    <img src="images/footer.jfif" alt="Pied de page du projet">
 </footer>
 .footer {
     width: 100%;
