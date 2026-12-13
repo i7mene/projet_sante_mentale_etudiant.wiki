@@ -591,4 +591,6 @@ La publication permet de rendre le tableau de bord accessible directement depuis
 
 ![Pied de page du projet](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/footer.jfif)
 
+Propositions de Bouchefa Kheira Dalia : 
+
 ![Propositions de Bouchefa Kheira Dalia](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/Document102_page-0001.jpg)
