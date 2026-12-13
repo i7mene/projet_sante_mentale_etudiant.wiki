@@ -162,6 +162,8 @@ Il comprend notamment des informations sur :
 
 Nous avons conçu un questionnaire anonyme intitulé « Santé mentale et vie étudiante », diffusé à l'aide de Google Forms auprès de notre entourage étudiant.
 
+**lien :** (https://docs.google.com/forms/d/e/1FAIpQLScHcduTBhnw4LbeoT8fYrt1exuZGOzcuPsZ2JYkMBK0Fm-B5w/viewform)
+
 Le questionnaire comprend neuf sections, dont une introduction :
 
 1. Profil de l'étudiant.
