@@ -14,8 +14,9 @@ Technologie principale | D3.js
 </body>
 </html># Santé mentale et vie étudiante
 
-Bienvenue sur le Wiki du projet **Santé mentale et vie étudiante**, réalisé dans le cadre du Master 2 Data Science à l'Université Claude Bernard Lyon 1, pour l'année universitaire 2026–2027.
+Bienvenue sur le Wiki du projet **Santé mentale et vie étudiante**, réalisé dans le cadre du Master 2 Data Science à l'Université Claude Bernard Lyon 1, pour l'année universitaire 2026–2027.****
 
+****Les maquettes réalisées lors de la phase de conception sont regroupées dans un document PDF, disponible en pièce jointe. Il présente les différentes propositions visuelles ainsi que les pistes retenues pour la conception du tableau de bord.****
 ## Présentation
 
 Ce projet porte sur l'exploration des facteurs associés à la santé mentale et au bien-être des étudiants.
