@@ -14,9 +14,8 @@ Technologie principale | D3.js
 </body>
 </html># Santé mentale et vie étudiante
 
-Bienvenue sur le Wiki du projet **Santé mentale et vie étudiante**, réalisé dans le cadre du Master 2 Data Science à l'Université Claude Bernard Lyon 1, pour l'année universitaire 2026–2027.****
+Bienvenue sur le Wiki du projet **Santé mentale et vie étudiante**, réalisé dans le cadre du Master 2 Data Science à l'Université Claude Bernard Lyon 1, pour l'année universitaire 2026–2027.
 
-****Les maquettes réalisées lors de la phase de conception sont regroupées dans un document PDF, disponible en pièce jointe. Il présente les différentes propositions visuelles ainsi que les pistes retenues pour la conception du tableau de bord.****
 ## Présentation
 
 Ce projet porte sur l'exploration des facteurs associés à la santé mentale et au bien-être des étudiants.
@@ -99,8 +98,6 @@ Le stress est regroupé en trois classes :
 - Modéré : 5 à 7.
 - Élevé : 8 à 10.
 
-L'objectif est d'identifier les facteurs les plus fréquemment associés à un stress élevé.
-
 ### Étudier le lien entre santé mentale et parcours universitaire
 
 L'utilisateur explore les relations entre :
@@ -109,8 +106,6 @@ L'utilisateur explore les relations entre :
 - Les difficultés de concentration.
 - Les difficultés de motivation.
 - L'impact perçu sur les résultats académiques.
-
-Cette analyse permet d'observer si les étudiants déclarant une moins bonne santé mentale signalent également davantage de difficultés dans leurs études.
 
 ### Comparer les profils d'étudiants
 
@@ -121,8 +116,6 @@ L'utilisateur peut comparer les réponses selon :
 - Le domaine de formation.
 - L'activité professionnelle en parallèle.
 
-Ces critères sont mis en relation avec le sentiment de solitude, le soutien de l'entourage et la situation financière.
-
 L'âge n'est volontairement pas retenu comme critère principal, car 53 répondants sur 55 ont entre 18 et 25 ans.
 
 ## Justification
@@ -132,8 +125,6 @@ Ces trois tâches permettent d'aborder progressivement la problématique :
 1. Comprendre les facteurs associés au stress.
 2. Explorer les conséquences perçues sur les études.
 3. Identifier les profils et les conditions de vie concernés.
-
-Elles correspondent aux principales dimensions abordées dans notre questionnaire.
 
 ---
 
@@ -240,8 +231,6 @@ Les 12 répondants de niveau Doctorat appartiennent tous au domaine de la santé
 
 ## Indicateurs principaux
 
-Les résultats du questionnaire font apparaître les indicateurs suivants :
-
 | Indicateur | Résultat |
 |---|---:|
 | Nombre de répondants | 55 |
@@ -340,6 +329,8 @@ Les propositions ont ensuite servi de base à la conception des maquettes.
 
 ## Maquette du tableau de bord
 
+Les maquettes du tableau de bord sont regroupées dans un document PDF disponible dans les fichiers du dépôt GitHub. Ce document présente les propositions de conception et permet de visualiser l'organisation envisagée pour les différentes pages du tableau de bord.
+
 La maquette détaillée présente une vue regroupant :
 
 ### Indicateurs clés
@@ -388,8 +379,6 @@ Compte tenu de la sensibilité du sujet, des ressources d'accompagnement seront 
 # Choix techniques
 
 ## Technologies utilisées
-
-Le projet repose sur des technologies web permettant de développer une application interactive et accessible depuis un navigateur.
 
 | Technologie | Rôle |
 |---|---|
