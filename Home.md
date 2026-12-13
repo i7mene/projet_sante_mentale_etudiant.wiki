@@ -588,3 +588,5 @@ Les graphiques permettent de consulter les répartitions et les relations entre 
 Le projet étant une application web statique, il peut être publié avec GitHub Pages ou GitLab Pages.
 
 La publication permet de rendre le tableau de bord accessible directement depuis un navigateur, sans installation locale.
+
+![Pied de page du projet](https://raw.githubusercontent.com/i7mene/projet_sante_mentale_etudiant/main/images/footer.jfif)
